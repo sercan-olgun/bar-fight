@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Bar Fight: Neon</title>
+<link rel="icon" href="data:,">
+<meta name="claude:search" content="Bar Fight: Neon is a polished portrait 9:16 mobile puzzle game set in a modern neon night bar. Draw a route for the hero to the exit door, shoving bar stools, cocktail tables, steel kegs and customers out of the way to start brawls and rack up chaos points, while avoiding angry customers and the bouncer's line of sight. Master levels add a drunk customer, an exploding gas tank and a whistle. Includes a title screen, 35 levels with star ratings and saved progress, level goals with a locked door, step-by-step tutorials with a pointing hand, live route preview with landing arrows, juicy hit effects, combo text, coins flying to the score, glassy neon interface, win and fail panels, Turkish and English text, sound settings and an unlock-all switch for recording.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#07061a;overflow:hidden;overscroll-behavior:none}
+body{background:radial-gradient(ellipse at 30% 30%,rgba(255,62,165,.16) 0%,rgba(0,0,0,0) 55%),radial-gradient(ellipse at 75% 70%,rgba(46,230,255,.13) 0%,rgba(0,0,0,0) 55%),#07061a}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+canvas{touch-action:none;display:block;border-radius:14px;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;cursor:pointer;box-shadow:0 10px 50px rgba(0,0,0,.7),0 0 40px rgba(255,62,165,.18)}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c" aria-label="Bar Fight: Neon"></canvas></div>
+<script src="core.js"></script>
+<script src="levels.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

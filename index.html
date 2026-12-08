@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Bar Fight</title>
+<link rel="icon" href="data:,">
+<meta name="claude:search" content="Bar Fight is a polished portrait 9:16 mobile puzzle game in a cartoon saloon. Draw a route for the cowboy to the exit door, shoving chairs, tables, barrels and customers out of the way to start brawls and rack up chaos points, while avoiding angry customers and the guard's line of sight. Includes a title screen, 30 levels with star ratings and saved progress, level goals with a locked door, step-by-step tutorials with a pointing hand, live route preview with landing arrows, juicy hit effects, combo text, coins flying to the score, win and fail panels, Turkish and English text, sound settings and an unlock-all switch for recording.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#120a06;overflow:hidden;overscroll-behavior:none}
+body{background:radial-gradient(ellipse at 50% 40%,#2a170d 0%,#120a06 70%)}
+#wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+canvas{touch-action:none;display:block;border-radius:14px;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;cursor:pointer;box-shadow:0 10px 50px rgba(0,0,0,.6)}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c" aria-label="Bar Fight"></canvas></div>
+<script src="core.js"></script>
+<script src="levels.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
